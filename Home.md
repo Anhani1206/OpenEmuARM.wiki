@@ -2,11 +2,11 @@
   <img src="https://raw.githubusercontent.com/nickybmon/OpenEmu-Silicon/main/docs/images/openemu-icon.png" width="96" alt="OpenEmu-Silicon"/>
 </p>
 
-# OpenEmu-Silicon Wiki
+# OpenEmuARMn Wiki
 
 Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rosetta required.
 
-**[Download the latest release →](https://github.com/nickybmon/OpenEmu-Silicon/releases)**
+**[Download the latest release →](https://github.com/Anhani1206/OpenEmuARM/releases)**
 
 ---
 
@@ -57,5 +57,5 @@ Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rose
 | **Architecture** | Apple Silicon (M1 / M2 / M3 / M4) — ARM64 native |
 | **Intel Macs** | Not supported |
 | **Notarized** | Yes — no Gatekeeper workaround needed |
-| **Repository** | [nickybmon/OpenEmu-Silicon](https://github.com/nickybmon/OpenEmu-Silicon) |
+| **Repository** | [nickybmon/OpenEmuARM](https://github.com/anhani1206/OpenEmuARM) |
 
