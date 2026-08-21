@@ -6,7 +6,7 @@ OpenEmu-Silicon includes built-in support for [RetroAchievements](https://retroa
 
 When you unlock an achievement, an overlay banner appears at the bottom of the game window showing the achievement name and point value. It fades in, holds for a few seconds, then fades out — no interruption to gameplay.
 
-![In-game achievement banner showing "Achievement Unlocked! A New Quest +10 pts" during Pokémon Emerald](images/ra-in-game-banner.png)
+![In-game achievement banner showing "Achievement Unlocked! A New Quest +10 pts" during Pokémon Emerald]images/ra-in-game-banner.png
 
 A notification also lands in macOS Notification Center so you have a record of everything you earned in a session.
 
