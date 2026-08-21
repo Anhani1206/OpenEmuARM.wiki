@@ -31,7 +31,6 @@ Drag and drop a ROM file onto the OpenEmu library window. OpenEmu detects the sy
 | Odyssey² / Videopac+ | `.bin` |
 | PC Engine / TurboGrafx-16 | `.pce` |
 | PC Engine CD / TurboGrafx-CD | `.cue`, `.ccd`, `.m3u` |
-| Pokémon Mini | `.min` |
 | Sega 32X | `.bin`, `.32x` |
 | Sega CD / Mega-CD | `.cue` |
 | Sega Dreamcast | `.cdi`, `.gdi` |
@@ -39,6 +38,7 @@ Drag and drop a ROM file onto the OpenEmu library window. OpenEmu detects the sy
 | Sega Master System | `.sms` |
 | Sega Saturn | `.cue`, `.ccd`, `.m3u` |
 | Sony PlayStation | `.cue`, `.ccd`, `.m3u` |
+| Sony PlayStation 2 | `.iso` |
 | Sony PSP | `.iso`, `.cso` |
 | Super Nintendo (SNES) | `.sfc`, `.smc` |
 | Vectrex | `.bin`, `.gam`, `.vec` |
