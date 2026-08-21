@@ -22,7 +22,7 @@ Your progress syncs to your RetroAchievements profile. You can see earned achiev
 
 ![RetroAchievements website showing progress for Zelda: The Minish Cap and Pokémon Emerald](
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anhani1206/OpenEmuARM/main/docs/images/ra-in-game-banner.png"/>
+  <img src="https://raw.githubusercontent.com/anhani1206/OpenEmuARM/main/docs/images/ra-website-progress.png"/>
 </p>
 
 ---
