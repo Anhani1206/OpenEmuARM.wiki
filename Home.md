@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anhani1206/OpenEmuARM/docs/images/openemu-icon.png" width="96" alt="OpenEmu-Silicon"/>
+  <img src="docs/images/openemu-icon.png" width="96" alt="OpenEmuARM"/>
 </p>
 
-# OpenEmuARMn Wiki
+# OpenEmuARM Wiki
 
 Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rosetta required.
 
