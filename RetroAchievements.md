@@ -6,15 +6,17 @@ OpenEmu-Silicon includes built-in support for [RetroAchievements](https://retroa
 
 When you unlock an achievement, an overlay banner appears at the bottom of the game window showing the achievement name and point value. It fades in, holds for a few seconds, then fades out — no interruption to gameplay.
 
-![In-game achievement banner showing "Achievement Unlocked! A New Quest +10 pts" during Pokémon Emerald](docs/images/ra-in-game-banner.png)
-
+![In-game achievement banner showing "Achievement Unlocked! A New Quest +10 pts" during Pokémon Emerald]
 <p align="center">
   <img src="https://raw.githubusercontent.com/anhani1206/OpenEmuARM/main/docs/images/ra-in-game-banner.png"/>
 </p>
 
 A notification also lands in macOS Notification Center so you have a record of everything you earned in a session.
 
-![macOS Notification Center showing multiple OpenEmu achievement notifications](docs/images/ra-notification-center.png)
+![macOS Notification Center showing multiple OpenEmu achievement notifications]
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anhani1206/OpenEmuARM/main/docs/images/ra-notification-center.png"/>
+</p>
 
 Your progress syncs to your RetroAchievements profile. You can see earned achievements, point totals, and completion percentage for every game you've played.
 
