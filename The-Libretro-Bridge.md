@@ -63,4 +63,4 @@ The bridge does not change any of that. The core still runs inside OpenEmu's pro
 
 ---
 
-_Want to help work on the bridge? See [`CONTRIBUTING.md`](https://github.com/nickybmon/OpenEmu-Silicon/blob/main/CONTRIBUTING.md) and the [project board](https://github.com/users/nickybmon/projects/5)._
+_Want to help work on the bridge? See [`CONTRIBUTING.md`](https://github.com/anhani1206/OpenEmuARM/blob/main/CONTRIBUTING.md) and the [project board](https://github.com/users/nickybmon/projects/5)._
