@@ -14,7 +14,7 @@ A notification also lands in macOS Notification Center so you have a record of e
 
 Your progress syncs to your RetroAchievements profile. You can see earned achievements, point totals, and completion percentage for every game you've played.
 
-![RetroAchievements website showing progress for Zelda: The Minish Cap and Pokémon Emerald](images/ra-website-progress.png)
+![RetroAchievements website showing progress for Zelda: The Minish Cap and Pokémon Emerald] images/ra-in-game-banner.png
 
 ---
 
