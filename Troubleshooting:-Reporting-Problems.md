@@ -6,7 +6,7 @@ Read this before opening an issue. Most problems have a known solution.
 
 ## Before Reporting
 
-- **Search existing issues** at [github.com/nickybmon/OpenEmu-Silicon/issues](https://github.com/anhani1206/OpenEmuARM/issues) — your problem may already be tracked. If it is, add useful new information in a comment rather than opening a duplicate.
+- **Search existing issues** at [github.com/anhani1206/OpenEmuARM/issues](https://github.com/anhani1206/OpenEmuARM/issues) — your problem may already be tracked. If it is, add useful new information in a comment rather than opening a duplicate.
 - **Use the latest release.** Only the current release is supported. Check [Releases](https://github.com/anhani1206/OpenEmuARM/releases) and update first.
 - **Read the relevant guide** — many common issues are covered in [[Importing Games]], [[BIOS Files]], [[CD-Based Games]], and [[Troubleshooting: Input Problems]].
 
