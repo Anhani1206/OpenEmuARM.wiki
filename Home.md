@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nickybmon/OpenEmu-Silicon/main/docs/images/openemu-icon.png" width="96" alt="OpenEmu-Silicon"/>
+  <img src="https://raw.githubusercontent.com/anhani1206/OpenEmuARM/main/docs/images/openemu-icon.png" width="96" alt="OpenEmu-Silicon"/>
 </p>
 
 # OpenEmuARMn Wiki
