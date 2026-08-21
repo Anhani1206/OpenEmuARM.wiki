@@ -59,7 +59,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Watara Supervision | [Potator](https://github.com/alekmaul/potator) | `.sv` | No | ✅ |
 | Wii | [Dolphin](https://dolphin-emu.org) | `.iso`, `.wbfs`, `.ciso`, `.wad` | No | ✅ still being tested |
 | WonderSwan | [Mednafen](https://mednafen.github.io) | `.ws`, `.wsc` | No | ✅ |
-| 3DO | [4DO](https://github.com/fourdo/fourdo) 2.3.1 | `.iso`, `.cue` | Yes — `panafz10.bin` | ✅ |
+| 3DO | [4DO](https://github.com/fourdo/fourdo) 2.3.1 / [Opera](https://docs.libretro.com/library/opera/) | `.iso`, `.cue`, `.bin`, `.chd` | Yes — `panafz10.bin` /  |  ✅ |
 
 \* SNES only needs BIOS for 3 specific games (SD Gundam GX, Hayazashi Nidan Morita Shogi 1 & 2). See [[BIOS Files]].
 
