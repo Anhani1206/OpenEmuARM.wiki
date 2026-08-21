@@ -8,6 +8,10 @@ When you unlock an achievement, an overlay banner appears at the bottom of the g
 
 ![In-game achievement banner showing "Achievement Unlocked! A New Quest +10 pts" during Pokémon Emerald](docs/images/ra-in-game-banner.png)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nickybmon/OpenEmu-Silicon/main/docs/images/openemu-icon.png" width="96" alt="OpenEmu-Silicon"/>
+</p>
+
 A notification also lands in macOS Notification Center so you have a record of everything you earned in a session.
 
 ![macOS Notification Center showing multiple OpenEmu achievement notifications](docs/images/ra-notification-center.png)
