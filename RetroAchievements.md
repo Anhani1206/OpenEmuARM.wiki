@@ -10,11 +10,11 @@ When you unlock an achievement, an overlay banner appears at the bottom of the g
 
 A notification also lands in macOS Notification Center so you have a record of everything you earned in a session.
 
-![macOS Notification Center showing multiple OpenEmu achievement notifications](images/ra-notification-center.png)
+![macOS Notification Center showing multiple OpenEmu achievement notifications](docs/images/ra-notification-center.png)
 
 Your progress syncs to your RetroAchievements profile. You can see earned achievements, point totals, and completion percentage for every game you've played.
 
-![RetroAchievements website showing progress for Zelda: The Minish Cap and Pokémon Emerald](images/ra-in-game-banner.png)
+![RetroAchievements website showing progress for Zelda: The Minish Cap and Pokémon Emerald](docs/images/ra-in-game-banner.png)
 
 ---
 
