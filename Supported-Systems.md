@@ -34,7 +34,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Intellivision | [Bliss](https://github.com/jeremiah-sypult/BlissEmu) | `.bin`, `.int`, `.intv`, `.rom` | Yes — `exec.bin`, `grom.bin` | ✅ |
 | MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ⚠️ |
 | Neo Geo Pocket | [Mednafen](https://mednafen.github.io) | `.ngp`, `.ngc` | No | ✅ |
-| Neo Geo | [FinalBurn Neo](https://fbneo.com) | `.zip`,  | No | ✅ |
+| Neo Geo | [FinalBurn Neo](https://fbneo.com) | `.zip`  | No | ✅ |
 | Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) 1.52.1 / [FCEU](https://github.com/TASEmulators/fceux) 2.6.7 | `.nes` | No | ✅ 🏆 |
 | Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.11 | `.n64`, `.v64`, `.z64` | No | ✅ 🏆 |
 | Nintendo DS | [DeSmuME](https://desmume.org) 0.9.14 | `.nds` | No | ✅ |
@@ -52,6 +52,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Sega Saturn | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ✅ |
 | SG-1000 | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) | `.sg` | No | ✅ 🏆 |
 | Sony PlayStation | [Mednafen](https://mednafen.github.io) 1.26.2 | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ✅ 🏆 |
+| Sony PlayStation  2| [ARMSX2](https://armsx2.net) | `.iso` | Yes — regional BIOS | ✅ 🏆 |
 | Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | `.iso`, `.cso` | No | ✅ |
 | Super Nintendo (SNES) | [Snes9x](https://github.com/snes9xgit/snes9x) 1.63.1 / [BSNES](https://github.com/bsnes-emu/bsnes) | `.sfc`, `.smc` | No* | ✅ 🏆 |
 | Vectrex | [VecXGL](https://github.com/james7780/VecXGL) | `.bin`, `.gam`, `.vec` | No | ✅ |
@@ -72,7 +73,6 @@ These systems appear in the app UI but there is no emulation core — games cann
 | System | Situation |
 |--------|-----------|
 | Commodore 64 | ⚠️ No native core. VICE x64 is playable via the RetroArch local core picker — see [[Using-RetroArch-Cores]]. Known issue: keyboard input causes crashes. ([#390](https://github.com/nickybmon/OpenEmu-Silicon/issues/390)) |
-| PlayStation 2 | ❌ System plugin exists. No PS2 emulator has ever had a working OpenEmu wrapper. Very high complexity — not planned. |
 | Sega VMU | ❌ System plugin exists. The VMU is a Dreamcast memory card peripheral, not a standalone console — no emulator is expected here. |
 
 ---
