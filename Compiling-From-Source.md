@@ -12,7 +12,7 @@ These instructions are for contributors who want to build OpenEmu-Silicon from s
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/nickybmon/OpenEmu-Silicon.git
+git clone https://github.com/anhani1206/OpenEmuARM.git
 cd OpenEmu-Silicon
 ```
 
@@ -101,4 +101,4 @@ codesign --force --sign - "$DEST"
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/nickybmon/OpenEmu-Silicon/blob/main/CONTRIBUTING.md) in the repository for the contribution workflow.
+See [CONTRIBUTING.md](https://github.com/anhani1206/OpenEmuARM/blob/main/CONTRIBUTING.md) in the repository for the contribution workflow.
