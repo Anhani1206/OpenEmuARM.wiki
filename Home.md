@@ -53,8 +53,8 @@ Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rose
 
 | | |
 |---|---|
-| **Platform** | macOS 11.0 (Big Sur) or later |
-| **Architecture** | Apple Silicon (M1 / M2 / M3 / M4) — ARM64 native |
+| **Platform** | macOS 12.0 (Monterrey) or later |
+| **Architecture** | Apple Silicon (M1 / M2 / M3 / M4 / M5) — ARM64 native |
 | **Intel Macs** | Not supported |
 | **Notarized** | Yes — no Gatekeeper workaround needed |
 | **Repository** | [anhani1206/OpenEmuARM](https://github.com/anhani1206/OpenEmuARM) |
