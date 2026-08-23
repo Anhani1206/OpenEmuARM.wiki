@@ -1,0 +1,1 @@
+Please see the new [CD-based games](https://github.com/anhani1206/OpenEmuARM/wiki/User-guide:-CD-based-games) guide.
