@@ -1,4 +1,4 @@
-# Migrating from OpenEmu to OpenEmu-Silicon
+# Migrating from OpenEmu to OpenEmuARM
 
 If you've been using the original OpenEmu on an Intel Mac or via Rosetta 2 and are switching to OpenEmu-Silicon, here's what to expect.
 
@@ -12,7 +12,7 @@ Your game library, ROM files, save states, screenshots, and settings carry over 
 
 ## How data is preserved
 
-OpenEmu-Silicon uses the exact same bundle identifier (`org.openemu.OpenEmu`) and the same data directory as the original OpenEmu:
+OpenEmuARM uses the exact same bundle identifier (`org.openemu.OpenEmu`) and the same data directory as the original OpenEmu:
 
 ```
 ~/Library/Application Support/OpenEmu/
@@ -26,7 +26,7 @@ When you launch OpenEmu-Silicon for the first time, it opens the existing librar
 
 ### Cores are upgraded to ARM64
 
-The original OpenEmu used Intel (x86_64) cores. OpenEmu-Silicon requires ARM64 cores. On first launch, the app automatically:
+The original OpenEmu used Intel (x86_64) cores. OpenEmuARM requires ARM64 cores. On first launch, the app automatically:
 
 1. Scans your installed cores for Intel-only binaries
 2. Moves them to `~/Library/Application Support/OpenEmu/Cores/Legacy/` (not deleted)
@@ -125,7 +125,7 @@ Because both apps use the same data directory and bundle identifier, **you canno
 
 If something goes wrong and you need to go back:
 
-1. Quit OpenEmu-Silicon
+1. Quit OpenEmuARM
 2. Restore your save state backup (if you made one)
 3. Relaunch the original OpenEmu
 
