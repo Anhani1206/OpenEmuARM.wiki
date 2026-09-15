@@ -10,7 +10,7 @@ CD-based games require more setup than cartridge ROMs. Follow this guide careful
 
 - **Do not import compressed archives** (`.zip`, `.rar`, `.7z`) — extract them first with [The Unarchiver](https://apps.apple.com/us/app/the-unarchiver/id425424353?mt=12).
 - **Check your BIOS files** — most CD systems require BIOS files. See [[BIOS Files]] before importing.
-- Import the **descriptor file** (`.cue`, `.ccd`, or `.m3u`), not the `.bin` or `.iso` directly. OpenEmu will pull in all associated files automatically.
+- Import the **descriptor file** (`.cue`, `.ccd`, or `.m3u`), not the `.bin` or `.iso` directly. OpenEmuARM will pull in all associated files automatically.
 
 ---
 
