@@ -10,7 +10,7 @@ Before any controller or keyboard will work in-game:
 
 1. Open **System Settings → Privacy & Security → Input Monitoring**
 2. Add **OpenEmuARM** to the list
-3. Quit and relaunch OpenEmu
+3. Quit and relaunch OpenEmuARM
 
 This applies to all input — wired controllers, wireless controllers, and keyboard. See [[Troubleshooting: Input Problems]] if you still have issues after granting this.
 
