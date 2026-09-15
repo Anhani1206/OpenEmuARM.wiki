@@ -1,6 +1,6 @@
 # RetroAchievements
 
-OpenEmu-Silicon includes built-in support for [RetroAchievements](https://retroachievements.org) — a free service that adds achievements to classic games. As you play, achievements are tracked in real time and credited to your account on the RetroAchievements website.
+OpenEmuARM includes built-in support for [RetroAchievements](https://retroachievements.org) — a free service that adds achievements to classic games. As you play, achievements are tracked in real time and credited to your account on the RetroAchievements website.
 
 ## What it looks like
 
@@ -13,7 +13,7 @@ When you unlock an achievement, an overlay banner appears at the bottom of the g
 
 A notification also lands in macOS Notification Center so you have a record of everything you earned in a session.
 
-![macOS Notification Center showing multiple OpenEmu achievement notifications]
+![macOS Notification Center showing multiple OpenEmuARM achievement notifications]
 <p align="center">
   <img src="https://raw.githubusercontent.com/anhani1206/OpenEmuARM/main/docs/images/ra-notification-center.png"/>
 </p>
@@ -31,9 +31,9 @@ Your progress syncs to your RetroAchievements profile. You can see earned achiev
 
 ### 1. Create a RetroAchievements account
 
-Sign up for free at [retroachievements.org](https://retroachievements.org). Your username and progress are stored on their servers — achievements you earn in OpenEmu-Silicon will appear on your profile.
+Sign up for free at [retroachievements.org](https://retroachievements.org). Your username and progress are stored on their servers — achievements you earn in OpenEmuARM will appear on your profile.
 
-### 2. Sign in from OpenEmu Preferences
+### 2. Sign in from OpenEmuARM Preferences
 
 Open **OpenEmu → Preferences → Achievements** and enter your RetroAchievements username and password.
 
@@ -70,11 +70,11 @@ Rollout is continuing in phases. Track each phase in the linked issue:
 
 | Phase | Systems |
 |-------|---------|
-| [Phase 2](https://github.com/nickybmon/OpenEmu-Silicon/issues/366) | PC Engine / TurboGrafx-16, PC Engine CD, Atari Lynx, Neo Geo Pocket, Sega 32X, Dreamcast, GameCube, Wii |
-| [Phase 3](https://github.com/nickybmon/OpenEmu-Silicon/issues/367) | Sega Saturn, Virtual Boy, WonderSwan, PC-FX |
-| [Phase 4](https://github.com/nickybmon/OpenEmu-Silicon/issues/368) | Nintendo DS, PSP, Atari 2600/5200/7800/8-bit, ColecoVision, MSX, Intellivision, 3DO, Odyssey², Vectrex, Pokémon Mini, Watara Supervision, Commodore 64 |
+| [Phase 2](https://github.com/anhani1206/OpenEmuARM/issues/366) | PC Engine / TurboGrafx-16, PC Engine CD, Atari Lynx, Neo Geo Pocket, Sega 32X, Dreamcast, GameCube, Wii |
+| [Phase 3](https://github.com/anhani1206/OpenEmuARM/issues/367) | Sega Saturn, Virtual Boy, WonderSwan, PC-FX |
+| [Phase 4](https://github.com/anhani1206/OpenEmuARM/issues/368) | Nintendo DS, PSP, Atari 2600/5200/7800/8-bit, ColecoVision, MSX, Intellivision, 3DO, Odyssey², Vectrex, Pokémon Mini, Watara Supervision, Commodore 64 |
 
-> **Known issue:** On some slow-loading ROMs, achievements may not register on first launch. Closing and relaunching the game resolves it. ([#425](https://github.com/nickybmon/OpenEmu-Silicon/issues/425))
+> **Known issue:** On some slow-loading ROMs, achievements may not register on first launch. Closing and relaunching the game resolves it. ([#425](https://github.com/anhani1206/OpenEmuARM/issues/425))
 
 ---
 
