@@ -2,7 +2,7 @@
 
 ## The Short Version
 
-Drag and drop a ROM file onto the OpenEmu library window. OpenEmu detects the system automatically and adds it to the correct library.
+Drag and drop a ROM file onto the OpenEmuARM library window. OpenEmu detects the system automatically and adds it to the correct library.
 
 **Exceptions:**
 - **CD-based games** (PlayStation, Sega CD, Saturn, Dreamcast, TurboGrafx-CD): follow the [[CD-Based Games]] guide — they require CUE sheets or M3U files.
@@ -62,7 +62,7 @@ Drag and drop a ROM file onto the OpenEmu library window. OpenEmu detects the sy
 A file with this path is already in your library. OpenEmu does not import duplicates.
 
 ### "Already in library, but manually deleted or unreachable"
-You previously deleted the game file outside of OpenEmu. **Do not manually delete game files from your library folder** — always remove games through the app. To fix, use OpenEmu's library management to properly remove the broken entry, then re-import.
+You previously deleted the game file outside of OpenEmuARM. **Do not manually delete game files from your library folder** — always remove games through the app. To fix, use OpenEmu's library management to properly remove the broken entry, then re-import.
 
 ### "No valid system detected"
 The file doesn't match any supported system, or the correct system core isn't installed. Check that the core is installed under **OpenEmu → Preferences → Cores**.
@@ -91,4 +91,4 @@ The CUE file is malformed. Get a clean dump — Archive.org Redump sets are the 
 
 - **Redump sets** from Archive.org are the most reliable source for CD-based game dumps — they use verified, well-structured CUE+BIN format.
 - If a `.bin` file isn't being recognized, use the **Import Issue Resolver** (the small icon at the bottom-left of the library window) to manually assign it to the correct system.
-- Large game collections can be dragged in as a folder — OpenEmu will recursively scan and import supported files.
+- Large game collections can be dragged in as a folder — OpenEmuARM will recursively scan and import supported files.
