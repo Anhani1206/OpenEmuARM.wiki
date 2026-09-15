@@ -9,7 +9,7 @@ OpenEmu accesses input devices directly through the IOKit HID interface, giving 
 Before any controller or keyboard will work in-game:
 
 1. Open **System Settings → Privacy & Security → Input Monitoring**
-2. Add **OpenEmu** to the list
+2. Add **OpenEmuARM** to the list
 3. Quit and relaunch OpenEmu
 
 This applies to all input — wired controllers, wireless controllers, and keyboard. See [[Troubleshooting: Input Problems]] if you still have issues after granting this.
@@ -21,7 +21,7 @@ This applies to all input — wired controllers, wireless controllers, and keybo
 For wireless Bluetooth controllers:
 
 1. Open **System Settings → Privacy & Security → Bluetooth**
-2. Add **OpenEmu**
+2. Add **OpenEmuARM**
 
 ---
 
@@ -51,7 +51,7 @@ These controllers are detected and mapped automatically — no manual setup need
 The DualShock 3 uses a non-standard Bluetooth pairing process. To pair:
 
 1. Connect the controller via USB.
-2. In OpenEmu, go to **Preferences → Controls**.
+2. In OpenEmuARM, go to **Preferences → Controls**.
 3. Select a system and click the input field for a button.
 4. Press the corresponding button on the controller.
 
@@ -71,7 +71,7 @@ Once mapped via USB, the controller can be used wirelessly.
 
 Any HID-compliant controller not listed above can be mapped manually:
 
-1. Go to **OpenEmu → Preferences → Controls**.
+1. Go to **OpenEmuARM → Preferences → Controls**.
 2. Select the system you want to configure.
 3. Click a button field, then press the physical button on your controller to assign it.
 
@@ -86,4 +86,4 @@ Any HID-compliant controller not listed above can be mapped manually:
 
 ## Input Interference
 
-Some applications grab exclusive access to input devices and block OpenEmu from receiving events. See [[Troubleshooting: Input Problems]] for the full list of conflicting apps.
+Some applications grab exclusive access to input devices and block OpenEmuARM from receiving events. See [[Troubleshooting: Input Problems]] for the full list of conflicting apps.
