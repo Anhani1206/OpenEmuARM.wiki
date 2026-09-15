@@ -3,16 +3,16 @@
 ## Download and Install
 
 1. Go to the **[Releases page](https://github.com/anhani1206/OpenEmuARM/releases)** and download the latest `.dmg`.
-2. Open the DMG and drag **OpenEmu.app** to your Applications folder.
+2. Open the DMG and drag **OpenEmuARM.app** to your Applications folder.
 3. Launch OpenEmu. The app is notarized by Apple — no Gatekeeper workaround or `xattr` command is needed.
 
-> **Requirements:** macOS 11.0 (Big Sur) or later, Apple Silicon Mac (M1/M2/M3/M4). Intel Macs are not supported.
+> **Requirements:** macOS 26.0 (Tahoe) or later, Apple Silicon Mac (M1/M2/M3/M4). Intel Macs are not supported.
 
 ---
 
 ## First Launch
 
-The first time you open OpenEmu, a Setup Assistant walks you through core installation. The cores are the emulation engines for each system.
+The first time you open OpenEmuARM, a Setup Assistant walks you through core installation. The cores are the emulation engines for each system.
 
 **Leave the core selection as-is unless you know exactly what you're doing.** Installing all available cores is the right choice for most users.
 
@@ -27,15 +27,15 @@ OpenEmu accesses controllers and keyboards at the hardware level (via IOKit HID)
 If your keyboard or controller isn't responding in-game:
 
 1. Open **System Settings → Privacy & Security → Input Monitoring**
-2. Add **OpenEmu** to the list (use the `+` button or drag the app in)
+2. Add **OpenEmuARM** to the list (use the `+` button or drag the app in)
 
-Even though macOS labels this "keyboard monitoring," it applies to all input devices including gamepads. OpenEmu cannot read your passwords — macOS blocks that automatically.
+Even though macOS labels this "keyboard monitoring," it applies to all input devices including gamepads. OpenEmuARM cannot read your passwords — macOS blocks that automatically.
 
 ---
 
 ## Adding Your First Game
 
-Drag and drop a ROM file onto the OpenEmu library window. That's it.
+Drag and drop a ROM file onto the OpenEmuARM library window. That's it.
 
 - For standard cartridge-based games (NES, SNES, GBA, etc.): just drop the file.
 - For CD-based games (PlayStation, Sega CD, Saturn, etc.): follow the [[CD-Based Games]] guide — these require extra steps.
@@ -45,7 +45,7 @@ Drag and drop a ROM file onto the OpenEmu library window. That's it.
 
 ## Cover Art
 
-OpenEmu-Silicon integrates with [ScreenScraper](https://www.screenscraper.fr) for automatic box art. Go to **OpenEmu → Preferences → Cover Art**, enter your screenscraper.fr credentials (free account), and your library will fill in automatically.
+OpenEmuARM integrates with [ScreenScraper](https://www.screenscraper.fr) for automatic box art. Go to **OpenEmuARM → Preferences → Cover Art**, enter your screenscraper.fr credentials (free account), and your library will fill in automatically.
 
 ---
 
