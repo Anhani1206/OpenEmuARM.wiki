@@ -1,11 +1,11 @@
 # Compiling From Source
 
-These instructions are for contributors who want to build OpenEmu-Silicon from source.
+These instructions are for contributors who want to build OpenEmuARM from source.
 
 ## Requirements
 
 - Apple Silicon Mac (M1 / M2 / M3 / M4)
-- macOS 11.0 or later (macOS 14 Sonoma or later recommended for development)
+- macOS 26.0 or later (macOS 14 Sonoma or later recommended for development)
 - Xcode 15 or later (Xcode 26 used for active development)
 - Git
 
