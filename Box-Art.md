@@ -1,6 +1,6 @@
 # Box Art
 
-OpenEmu-Silicon fetches cover art automatically from [ScreenScraper](https://www.screenscraper.fr), a community-maintained database of game artwork and metadata.
+OpenEmuARM fetches cover art automatically from [ScreenScraper](https://www.screenscraper.fr), a community-maintained database of game artwork and metadata.
 
 ---
 
@@ -14,7 +14,7 @@ An account isn't strictly required — anonymous access works — but anonymous 
 
 ### 2. Enter your credentials in OpenEmu
 
-1. Open **OpenEmu → Preferences → Cover Art**
+1. Open **OpenEmuARM → Preferences → Cover Art**
 2. Enter your **screenscraper.fr username and password**
 3. Click **Save**
 
@@ -24,9 +24,9 @@ The status line will update to show **"Signed in as [username]"** when credentia
 
 ## How It Works
 
-Cover art is fetched automatically whenever you import a game. OpenEmu identifies the game by its **MD5 checksum** first (the most reliable match), then falls back to the ROM filename if the checksum isn't in the database.
+Cover art is fetched automatically whenever you import a game. OpenEmuARM identifies the game by its **MD5 checksum** first (the most reliable match), then falls back to the ROM filename if the checksum isn't in the database.
 
-For each matched game, OpenEmu fetches:
+For each matched game, OpenEmuARM fetches:
 - Box art (cover image)
 - Game title (used to correct display names for games with odd filenames)
 - Game description
