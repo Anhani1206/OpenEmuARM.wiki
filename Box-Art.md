@@ -12,7 +12,7 @@ Go to **[screenscraper.fr](https://www.screenscraper.fr)** and register for a fr
 
 An account isn't strictly required — anonymous access works — but anonymous requests are heavily rate-limited, which means large libraries will stop getting art partway through. A free account gives you a much higher daily limit.
 
-### 2. Enter your credentials in OpenEmu
+### 2. Enter your credentials in OpenEmuARM
 
 1. Open **OpenEmuARM → Preferences → Cover Art**
 2. Enter your **screenscraper.fr username and password**
