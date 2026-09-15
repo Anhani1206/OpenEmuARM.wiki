@@ -10,7 +10,7 @@ Huge shoutout to @leocck for all their hard work on these features
 
 ## How to Add and Use Cheat Codes
 
-1. Launch a game in OpenEmu.
+1. Launch a game in OpenEmuARM.
 2. Move the mouse over the game window to reveal the HUD bar.
 3. Expand the **Cheats** context from the Options menu on the HUD.
 4. The menu lists any built-in cheats for the current game (if available). Toggle one on by clicking it — it takes effect immediately.
@@ -21,7 +21,7 @@ Huge shoutout to @leocck for all their hard work on these features
    - Check **Enable now** to activate the cheat as soon as you click Add
 7. Click **Add Cheat**.
 
-Your codes persist between sessions and are saved per-game (matched by ROM hash). Closing the game, quitting OpenEmu, and reopening will keep your codes and their enabled state.
+Your codes persist between sessions and are saved per-game (matched by ROM hash). Closing the game, quitting OpenEmuARM, and reopening will keep your codes and their enabled state.
 
 > **Tip:** to toggle a code off later, expand the Cheats menu again, then expand the cheat. The check mark on the **Enabled** option indicates whether it's currently active.
 
@@ -62,7 +62,7 @@ Cheat Search lets you scan a game's memory to find cheat codes yourself — no e
 
 ### How to use Cheat Search
 
-1. Launch a game in OpenEmu.
+1. Launch a game in OpenEmuARM.
 2. Move the mouse over the game window to reveal the HUD bar.
 3. Expand the **Cheats** context from the Options menu on the HUD.
 4. Click **Cheat Search…**.
@@ -175,7 +175,7 @@ When using any external source, make sure you're using codes for the correct **r
 
 ## Reporting Problems
 
-If a cheat that should work doesn't, or you think a built-in cheat is broken, please [open an issue](https://github.com/nickybmon/OpenEmu-Silicon/issues/new/choose) and include:
+If a cheat that should work doesn't, or you think a built-in cheat is broken, please [open an issue](https://github.com/anhani1206/OpenEmuARM/issues/new/choose) and include:
 
 - The system and game name (with region)
 - The exact code you tried
