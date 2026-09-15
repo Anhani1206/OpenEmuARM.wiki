@@ -8,7 +8,7 @@ Some systems require BIOS files to emulate — these are firmware dumps from the
 
 ## How to Install a BIOS
 
-1. Make sure the relevant system core is installed (check **OpenEmu → Preferences → Cores**).
+1. Make sure the relevant system core is installed (check **OpenEmuARM → Preferences → Cores**).
 2. Drag and drop the BIOS file onto your OpenEmu library window — just like adding a ROM.
 3. OpenEmu will validate the file and copy it to the correct location automatically.
 
