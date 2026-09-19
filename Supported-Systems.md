@@ -42,7 +42,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | PC Engine / TurboGrafx-16 | [Mednafen](https://mednafen.github.io) | `.pce` | No | ✅ |
 | PC Engine CD / TurboGrafx-CD | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — `syscard3.pce` | ✅ |
 | PC-FX | [Mednafen](https://mednafen.github.io) | `.cue` | Yes — regional BIOS | ✅ |
-| Pokémon Mini | [[PokeMini](https://github.com/pokerazor/pokemini) 0.6.0] | `.min` | No | ✅ |
+| Pokémon Mini | [PokeMini](https://github.com/pokerazor/pokemini) 0.6.0] | `.min` | No | ✅ |
 | GameCube | [Dolphin](https://dolphin-emu.org) | `.iso`, `.gcm`, `.gcz`, `.rvz`, `.ciso` | No | ✅ |
 | Sega 32X | [picodrive](https://github.com/notaz/picodrive) 1.93 | `.bin`, `.32x` | No | ✅ |
 | Sega CD / Mega-CD | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [picodrive](https://github.com/notaz/picodrive) | `.cue` | Yes — regional BIOS | ✅ 🏆 |
