@@ -138,6 +138,6 @@ Use `syscard3fix.pce` going forward.
 
 These systems work out of the box with no BIOS required:
 
-Atari 2600, Atari 7800, Atari Jaguar, ColecoVision, Game Boy / GBC, Game Boy Advance, Game Gear, MSX, NES / Famicom, Nintendo 64, Pokémon Mini, Sega 32X, Sega Genesis / Mega Drive, Sega Master System, Sony PSP, Super Nintendo (SNES), Vectrex, Watara Supervision, WonderSwan, 3DO
+Atari 2600, Atari 7800, Atari Jaguar, ColecoVision, Game Boy / GBC, Game Boy Advance, Game Gear, MSX, NES / Famicom, Nintendo 64, Pokémon Mini, Sega 32X, Sega Genesis / Mega Drive, Sega Master System, Sony PSP, Super Nintendo (SNES), Vectrex, Watara Supervision, WonderSwan.
 
 > **PSP note:** PPSSPP does not need a PSP firmware file to run most games. It has its own built-in HLE BIOS.
